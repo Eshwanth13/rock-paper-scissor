@@ -1,0 +1,119 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: gray;
+    font-family: Arial, sans-serif;
+}
+
+.heading{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    min-height: 80px;
+}
+
+.headname{
+    color: aliceblue;
+    font-size: clamp(1.5rem, 4vw, 3rem);
+}
+
+.circle{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    padding: 2rem;
+    flex-wrap: wrap;
+}
+
+.circle button{
+    width: clamp(90px, 18vw, 160px);
+    height: clamp(90px, 18vw, 160px);
+    border-radius: 50%;
+    border: 3px solid black;
+    background-size: cover;
+    background-position: center;
+}
+
+#paper{
+    background-image: url("paper.png");
+}
+#sci{
+    background-image: url("scissors.png");
+}
+#rock{
+    background-image: url("rock.png");
+}
+
+.circle button:hover{
+    cursor: pointer;
+    transform: scale(1.05);
+}
+
+.points{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    padding: 2rem;
+    flex-wrap: wrap;
+}
+
+.point1, .point2{
+    width: clamp(120px, 25vw, 200px);
+    height: clamp(120px, 25vw, 200px);
+    border-radius: 20%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.mine, .comp{
+    font-size: clamp(3rem, 8vw, 6rem);
+    font-weight: bold;
+}
+
+.point1{ color: red; }
+.point2{ color: blue; }
+
+.result{
+    display: flex;
+    justify-content: center;
+    padding: 1.5rem;
+}
+
+.resultbox{
+    background-color: rgb(83, 0, 128);
+    color: whitesmoke;
+    border-radius: 10px;
+    font-size: clamp(1rem, 3vw, 2rem);
+    padding: 1rem 1.5rem;
+    text-align: center;
+    max-width: 90%;
+}
+
+.reset{
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.resetbtn{
+    background-color: rgb(41, 5, 5);
+    color: rgb(192, 165, 165);
+    font-size: clamp(1.2rem, 3vw, 2.5rem);
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 10px;
+}
+
+.resetbtn:hover{
+    cursor: pointer;
+    transform: scale(1.05);
+}
